@@ -31,8 +31,8 @@
 | Bề rộng | Số thẻ trên hàng đầu | Chiều rộng thẻ đầu tiên (px) | Trang có cuộn ngang không |
 |---|---|---|---|
 | 390px | 1 | 351px | Không |
-| 768px | 1 | 678px | Không |
-| 1280px | 2 | 559px | Không |
+| 768px | 1 | 691px | Không |
+| 1280px | 2 | 547px | Không |
 
 Nếu số đo khác yêu cầu ở Mục 4.7, ghi chỗ sai và nguyên nhân:
 
